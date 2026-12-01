@@ -4478,5 +4478,23 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2126058645439828281/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/minimax-m3-1-flash/2126058645439828281"
+ },
+ {
+  "id": "2127581371464052819",
+  "title": "Historical 3D map exploration of Kuala Lumpur waterways",
+  "title_zh": "吉隆坡水道历史三维地图漫游",
+  "category": "3d-scene",
+  "author": {
+   "handle": "zeng_wt",
+   "name": "𝐙𝐞𝐧𝐠 💜"
+  },
+  "postUrl": "https://x.com/zeng_wt/status/2127581371464052819",
+  "createdAt": "2026-12-01T01:51:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2127581371464052819/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2127581371464052819/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/minimax-m3-1-flash/2127581371464052819"
  }
 ]
