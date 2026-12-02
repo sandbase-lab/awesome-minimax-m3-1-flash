@@ -4496,5 +4496,41 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2127581371464052819/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/minimax-m3-1-flash/2127581371464052819"
+ },
+ {
+  "id": "2128010192814285266",
+  "title": "Castle prompt comparison across multiple models",
+  "title_zh": "多模型城堡生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "doe_naps",
+   "name": "Doe"
+  },
+  "postUrl": "https://x.com/doe_naps/status/2128010192814285266",
+  "createdAt": "2026-12-02T06:15:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128010192814285266/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128010192814285266/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/minimax-m3-1-flash/2128010192814285266"
+ },
+ {
+  "id": "2128126630539431976",
+  "title": "A 3D rocket recovery web animation",
+  "title_zh": "3D火箭回收网页动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "leo114119",
+   "name": "Leo · Building w/ AI"
+  },
+  "postUrl": "https://x.com/leo114119/status/2128126630539431976",
+  "createdAt": "2026-12-02T13:58:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128126630539431976/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128126630539431976/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/minimax-m3-1-flash/2128126630539431976"
  }
 ]
